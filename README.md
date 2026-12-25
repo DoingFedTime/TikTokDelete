@@ -34,7 +34,7 @@ No more videos found. Done! Deleted 35 total.
 
 ## Warning
 
-This permanently deletes your videos. There is no undo. Make sure you have local copies of anything you want to keep before running this.
+This deletes every video on the account. TikTok keeps deleted posts for 30 days (Activity center > Recently deleted) and then removes them for good, and this script does not restore them. Make sure you have local copies of anything you want to keep before running this.
 
 ## License
 
