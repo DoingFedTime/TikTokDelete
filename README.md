@@ -13,7 +13,7 @@ The script uses React's internal event system to interact with TikTok Studio's U
 1. Log in to TikTok and go to **[TikTok Studio > Content](https://www.tiktok.com/tiktokstudio/content)**
 2. Open your browser's Developer Tools (`F12`)
 3. Click the **Console** tab
-4. Read `delete.js` first, then copy its contents and paste into the console. Never paste code you have not read into a browser console: it runs with full access to your logged-in session.
+4. Read `delete.js` first, then copy its contents and paste into the console. Never paste code you have not read into a browser console: it runs with full access to your logged-in session. If the browser refuses the paste, type `allow pasting` in the console and paste again.
 5. Press **Enter**
 
 The script will log each deletion:
@@ -28,9 +28,9 @@ No more videos found. Done! Deleted 35 total.
 
 - **No installation required**: runs entirely in the browser console
 - Tested on Chrome and Brave
-- Waits up to 8 seconds between deletions for TikTok's UI to re-render
+- Pauses 2 seconds after each deletion, then waits up to 8 seconds for the next video's menu button before it stops
 - If it stops early, just paste and run it again and it picks up where it left off
-- TikTok loads videos in batches; the script handles this automatically
+- The script does not scroll. It waits up to 8 seconds for the next video to appear and stops when none does. If videos were still loading, run it again
 
 ## Warning
 
@@ -38,4 +38,4 @@ This permanently deletes your videos. There is no undo. Make sure you have local
 
 ## License
 
-GPL-3.0
+GPL-3.0. See [LICENSE](LICENSE).
